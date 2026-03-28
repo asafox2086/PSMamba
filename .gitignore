@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+logs/
+log_advance/
+log10_others/
+comparison_tables/
+comparison_tables_log10/
+comparison_tables_latex/
+comparison_tables_latex_log10/
+generated_summaries/
+generated_summaries_compact/
+qualitative_comparisons/
+ablation_tables/
+data/
